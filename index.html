@@ -1,12 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fairuz Maulana Rizky | Dari Ide Jadi Karya</title>
+    <title>Portofolio Fairuz Maulana Rizky Mahasiswa Teknik Informatika Pasundan | Dari Ide Jadi Karya</title>
+  <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
+    <header class="navbar">
+      <div class="container">
+        <a href ="#hero" class="logo">Fairuz Maulana Rizky</a>
       <nav>
         <a href="#about">About</a>
         <a href="#skill">Skill</a>
@@ -15,19 +18,26 @@
       </nav>
     </header>
     <main>
-      <section id="hero">
-        <p>Halo Perkenalan, Saya Fairuz Maulana Rizky</p>
+      <section id="hero" class="hero">
+        <div class="container">
+        <p class="hero-greeting">Halo Perkenalan, Saya Fairuz Maulana Rizky</p>
         <h1>Dari Ide Jadi Karya</h1>
-        <p>
+        <p class ="hero-desc">
           Mahasiswa Teknik Informatika Universitas Pasundan yang mendalami
           pengembangan web, basis data, dan pemecahan masalah berbasis logika
           komputasi.
         </p>
+        <div class ="hero-cta">
+          <a href="#creation" class="btn btn-primary">Lihat Karya Saya</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+        </div>
       </section>
 
-      <section id="about">
+      <section id="about" class="section">
+        <div class="container">
         <h2>About</h2>
-        <p>
+        <p class="about-text">
           Saat ini, fokus belajar saya tertuju pada fundamental pengembangan web
           menggunakan HTML dan CSS—mulai dari menyusun struktur halaman hingga
           mengatur tata letak box model seperti pada website ini. Di sisi logika
@@ -41,6 +51,7 @@
           mengeksplorasi filosofi Bahasa dan Budaya Sunda—mulai dari Undak-usuk
           Basa hingga prinsip Silih asah, silih asih, silih asuh.
         </p>
+        </div>
       </section>
 
       <section id="skill">
