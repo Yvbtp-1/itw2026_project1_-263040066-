@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Fairuz Maulana Rizky Mahasiswa Teknik Informatika Pasundan | Dari Ide Jadi Karya</title>
+    <title>
+      Portofolio Fairuz Maulana Rizky Mahasiswa Teknik Informatika Pasundan |
+      Dari Ide Jadi Karya
+    </title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -16,12 +19,15 @@
           <a href="#creation">Creation</a>
           <a href="#contact">Contact</a>
         </nav>
+      </div>
     </header>
 
     <main>
       <section id="hero" class="hero">
         <div class="container">
-          <p class="hero-greeting">Halo Perkenalan, Saya Fairuz Maulana Rizky</p>
+          <p class="hero-greeting">
+            Halo Perkenalan, Saya Fairuz Maulana Rizky
+          </p>
           <h1>Dari Ide Jadi Karya</h1>
           <p class="hero-desc">
             Mahasiswa Teknik Informatika Universitas Pasundan yang mendalami
@@ -39,18 +45,19 @@
         <div class="container">
           <h2>About</h2>
           <p class="about-text">
-            Saat ini, fokus belajar saya tertuju pada fundamental pengembangan web
-            menggunakan HTML dan CSS—mulai dari menyusun struktur halaman hingga
-            mengatur tata letak box model seperti pada website ini. Di sisi logika
-            dan data, saya sedang mendalami perancangan serta kueri basis data
-            relasional dengan SQL, sekaligus melatih pemecahan masalah terstruktur
-            melalui Metode Berpikir Komputasi dalam proyek gim edukasi berbasis
-            Scratch. Di luar urusan praktikum, saya sangat menyukai proses
-            merancang alur cerita (storywriting) dan menguji mekanik permainan
-            (playtesting). Saat waktu luang, saya senang bermain gim strategi,
-            menjaga kebugaran lewat latihan fisik ringan di rumah, serta
-            mengeksplorasi filosofi Bahasa dan Budaya Sunda—mulai dari Undak-usuk
-            Basa hingga prinsip Silih asah, silih asih, silih asuh.
+            Saat ini, fokus belajar saya tertuju pada fundamental pengembangan
+            web menggunakan HTML dan CSS—mulai dari menyusun struktur halaman
+            hingga mengatur tata letak box model seperti pada website ini. Di
+            sisi logika dan data, saya sedang mendalami perancangan serta kueri
+            basis data relasional dengan SQL, sekaligus melatih pemecahan
+            masalah terstruktur melalui Metode Berpikir Komputasi dalam proyek
+            gim edukasi berbasis Scratch. Di luar urusan praktikum, saya sangat
+            menyukai proses merancang alur cerita (storywriting) dan menguji
+            mekanik permainan (playtesting). Saat waktu luang, saya senang
+            bermain gim strategi, menjaga kebugaran lewat latihan fisik ringan
+            di rumah, serta mengeksplorasi filosofi Bahasa dan Budaya
+            Sunda—mulai dari Undak-usuk Basa hingga prinsip Silih asah, silih
+            asih, silih asuh.
           </p>
         </div>
       </section>
@@ -58,14 +65,19 @@
       <section id="skill" class="section section-alt">
         <div class="container">
           <h2 class="section-title">Skill</h2>
-          <p class="section-subtitle">Kombinasi Kemampuan pengembangan web dan produksi visual yang saya kembangkan.</p>
+          <p class="section-subtitle">
+            Kombinasi Kemampuan pengembangan web dan produksi visual yang saya
+            kembangkan.
+          </p>
 
           <div class="skill-grid"></div>
           <article class="card">
             <h3>Web Development</h3>
-            <p>Membangun struktur halaman web semantik dengan HTML5 serta
-              mengatur tata letak responsif menggunakan CSS Box Model,
-              Flexbox, dan Grid.</p>
+            <p>
+              Membangun struktur halaman web semantik dengan HTML5 serta
+              mengatur tata letak responsif menggunakan CSS Box Model, Flexbox,
+              dan Grid.
+            </p>
           </article>
 
           <article class="card">
@@ -90,7 +102,9 @@
       <section id="creation" class="section">
         <div class="container">
           <h2>Creation</h2>
-          <p>Beberapa hasil karya dan proyek pilihan yang pernah saya kerjakan.</p>
+          <p>
+            Beberapa hasil karya dan proyek pilihan yang pernah saya kerjakan.
+          </p>
 
           <div class="creation-grid">
             <article class="card">
@@ -129,10 +143,11 @@
           <p>
             Jika Anda tertarik untuk berkolaborasi, berdiskusi, atau sekadar
             menyapa, jangan ragu untuk menghubungi saya melalui email di
+            <a href="mailto:fairuz.maulana.rizky@example.com">fairuz.maulana.rizky@example.com</a>
           </p>
 
-            <form class="contact-form" action="#" method ="post">
-              <div class="form-group">
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
               <label for="nama">Nama Lengkap</label>
               <input
                 type="text"
@@ -141,15 +156,34 @@
                 placeholder="Masukkan nama lengkap Anda"
                 autocomplete="name"
                 required
-                </div>
+              />
+            </div>
 
-                
-            <a href="mailto: semutlucu22@gmail.com">semutlucu22@gmail.com</a>
-            </form>
-          </p>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                type="text"
+                id="pesan"
+                name="pesan"
+                rows="5"
+                placeholder="Tulis pesan Anda di sini"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </form>
         </div>
       </section>
     </main>
-    <footer></footer>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; 2026 Fairuz Maulana Rizky &mdash; Teknik Informatika
+          Universitas Pasundan.
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
