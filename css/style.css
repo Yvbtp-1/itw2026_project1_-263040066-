@@ -5,7 +5,7 @@
   --text-muted:#475569;
   --primary: #2563eb;
   --primary-hover: #1e40af;
-  --body-color: #e2e8f0;
+  --border-color: #e2e8f0;
   --radius: 10px;
 }
 * {
@@ -56,3 +56,11 @@ img {
     background-color: var(--primary-hover);   
 }
 
+header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background-color: rgba(245, 243, 237, 0.94);
+    backdrop-filter: blur(16px);
+    border-bottom: var(--body-color);
+}
