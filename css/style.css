@@ -1,12 +1,15 @@
 :root {
-  --bg-main: #ffffff;
-  --bg-alt :#f8fafc;
-  --text-main: #0f172a;
-  --text-muted:#475569;
-  --primary: #2563eb;
-  --primary-hover: #1e40af;
-  --border-color: #e2e8f0;
-  --radius: 10px;
+  --bg-main: #f5f3ed;
+  --bg-alt: #edeae2;
+  --text-main: #181919;
+  --text-muted: #62635f;
+  --primary: #c64020;
+  --primary-fill: #ed512b;
+  --border-color: #d4d3cc;
+  --display-font: Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
+  --mono-font: "Consolas", "Courier New", monospace;
+  --radius: 4px;
+
 }
 * {
   margin: 0;
@@ -97,4 +100,12 @@ nav a:hover {
     color: var(--primary);
 }
 
+.hero {
+    padding: 80px 0 96px 0;
+    border-bottom :var(--border-color)
+}
+
+.eyebrow {
+    font-family: var();
+}
 
