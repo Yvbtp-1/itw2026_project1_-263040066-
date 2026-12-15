@@ -62,5 +62,39 @@ header {
     z-index: 20;
     background-color: rgba(245, 243, 237, 0.94);
     backdrop-filter: blur(16px);
-    border-bottom: var(--body-color);
+    border-bottom: 1px solid var(--body-color);
 }
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+.accent-text {
+    color: var(--primary);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap : 20px
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    text-decoration: none;
+    color: var(--primary);
+}
+
+
