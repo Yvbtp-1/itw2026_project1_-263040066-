@@ -258,3 +258,22 @@ margin-bottom :20px
 }
 
 /* 9. Responsif About & Skill untuk Tablet / HP */
+@media (max-width: 900px)
+.about-grid {
+    grid-template-colums: 1fr;
+    gap: 32px
+}
+
+.about-frame {
+    min-height: 240px;
+}
+
+.skills-grid {
+    grid-template-columns: 1fr;
+}
+
+@media (max-widht : 600px) {
+    .about-points{
+        grid-template-columns: 1fr;
+    }
+}
