@@ -173,5 +173,88 @@ nav a:hover {
   line-height: 1.48;
   color: var(--text-main);
   margin-bottom: 20px;
-  
 }
+
+.about-content p {
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: repeat(3.1fr);
+    gap: 20px;
+    margin-top: 32px;
+    padding-top:24px ;
+    border-top:1px solid var(--border-color) ;
+}
+
+.point-num {
+    display: block;
+    font-family: var(--mono-font);
+    font-size: 11px;
+    color :var(--primary)
+    margin-bottom: 8px;
+}
+
+.about-points h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+/* 8. Skill Section & Kartu Keahlian */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px ;
+}
+
+.skill-card {
+background-color: var(--bg-main);
+border : 1px solid var(--border-color)
+padding : 28px ;
+transition:transform 0.2s,border-color 0.2s,box-shadow 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--text-main);
+    box-shadow: 4px 4px 0 var(--border-color);
+}
+
+.skill-num {
+    display: block;
+    font-family: var(--mono-font);
+    font-size: 11px;
+    color: var(--primary);
+    margin-bottom: 16px;
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+font-size: 14px;
+color: var(--text-muted);
+margin-bottom :20px
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    font-family: var(--mono-font);
+    font-size: 11px;
+    padding: 4px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    color: var(--text-main);
+}
+
+/* 9. Responsif About & Skill untuk Tablet / HP */
