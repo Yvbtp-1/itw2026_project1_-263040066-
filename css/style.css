@@ -5,6 +5,7 @@
   --text-muted: #62635f;
   --primary: #c64020;
   --primary-fill: #ed512b;
+ --primary-hover: #a83318;
   --border-color: #d4d3cc;
   --display-font: Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
   --mono-font: "Consolas", "Courier New", monospace;
@@ -21,6 +22,12 @@ html {
   scroll-behavior: smooth;
 }
 
+body{
+  background-color: var(--bg-main);
+  color:var(--text-main);
+  font-family:Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
 img {
   display: block;
   max-width: 100%;
@@ -50,13 +57,37 @@ img {
   margin-bottom: 40px;
 }
 
+.btn{
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius);
+  border:  1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0,2s,color 0,2s,border-color 0,2s;
+}
 .btn-primary {
   background-color: var(--primary);
-  border-radius: var(--radius);
+  color:#ffffff;
+  border-color: var(--primary);
 }
 
 .btn-primary:hover {
   background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-main);
+  border-color: var(--text-main);
+}
+
+.btn-outline :hover {
+  background-color: var(--text-main);
+  color: var(--bg-main);
 }
 
 header {
@@ -66,6 +97,13 @@ header {
   background-color: rgba(245, 243, 237, 0.94);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-color);
+}
+
+header.container {
+  display :flex ;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
 }
 
 .logo {
@@ -83,7 +121,7 @@ header {
 nav {
   display: flex;
   align-items: center;
-  gap : 20px
+  gap : 20px ;
 }
 
 nav a {
@@ -102,7 +140,7 @@ nav a:hover {
 
 .hero {
   padding: 80px 0 96px 0;
-  border-bottom :var(--border-color)
+  border-bottom :1px solid var(--border-color)
 }
 
 .eyebrow {
@@ -137,7 +175,7 @@ nav a:hover {
 }
 
 .about-frame {
-  background-color: var();
+  background-color: var(--bg-alt);
   border: 1px solid var(--border-color);
   padding: 24px;
   min-height: 340px;
@@ -147,7 +185,7 @@ nav a:hover {
 }
 
 .frame-top,
-.frame-hottom {
+.frame-bottom {
   display: flex;
   justify-content: space-between ;
   font-family:var(--mono-font)
@@ -272,7 +310,7 @@ margin-bottom :20px
     grid-template-columns: 1fr;
 }
 
-@media (max-widht : 600px) {
+@media (max-width : 600px) {
     .about-points{
         grid-template-columns: 1fr;
     }
