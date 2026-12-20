@@ -316,3 +316,34 @@ margin-bottom :20px;
         grid-template-columns: 1fr;
     }
 }
+
+/* 10. Creation Section & Kartu Karya */
+.creation-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--bg-alt);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  transition; transform: 0.2s,border-color 0.2s,box-shadow 0.2s;
+}
+
+.card :hover {
+  background-color: var(--bg-alt);
+  border-color:var(--text-main) ;
+  box-shadow: 4px  4px 0 var(--border-color);
+}
+
+.card h3{
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
