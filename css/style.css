@@ -592,7 +592,7 @@ nav a span {
   display: block;
   position: relative;
   transition: 
-  transform:0.25s,
+  transform 0.25s,
   background-color 0.25s;
 }
 
@@ -620,7 +620,7 @@ nav a span {
 }
 
 .menu-check:checked + .menu-toggle .menu-lines::after {
-  transform: translateY('-6px') rotate(-45deg);
+  transform: translateY(-6px) rotate(-45deg);
 }
 
 .menu-check:focus-visible + .menu-toggle {
