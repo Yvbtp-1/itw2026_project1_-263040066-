@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <header>
       <div class="container">
         <a href="#hero" class="logo">Karsa<span class="accent-text">.</span></a>
 
@@ -28,18 +29,18 @@
         <fieldset class="theme-control">
           <legend class="sr-only">Pilih Tampilan situs</legend>
 
-          <input type="sr-only" type="radio" name="theme" id="theme-system" checked>
+          <input class="sr-only" type="radio" name="theme" id="theme-system" checked>
           <label for="theme-system" title="Ikuti tema perangkat">
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="4" witdh="18" height="130" rx="2"/>
+              <rect x="3" y="4" witdh="18" height="13" rx="2"/>
               <path d="M8 21h8m-4-4v4"/>
             </svg>
             <span class="sr-only">Sistem</span>
           </label>
           
           <input class="sr-only" type="radio" name="theme" id="theme-light">
-          <label for="theme-light" title="Mode Terang"></label>
-          <svg viewBox="0 0 24 24" aria-hidden="true"
+          <label for="theme-light" title="Mode Terang">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4"/>
           <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
             </svg>
@@ -61,7 +62,7 @@
       <section id="hero" class="hero">
         <div class="container">
           <p class="hero-greeting">
-            Halo Perkenalan, Saya Fairuz Maulana Rizky
+            Halo Perkenalkan, Saya Fairuz Maulana Rizky
           </p>
           <h1>Dari Ide Jadi <span class="accent-text">Karya.</span></h1>
           <p class="hero-desc">
@@ -151,6 +152,7 @@
 
       <section id="skill" class="section section-alt">
         <div class="container">
+          <p class="eyebrow">02 / SKILL</p>
           <h2 class="section-title">Skill</h2>
           <p class="section-subtitle">
             Kombinasi Kemampuan pengembangan web dan produksi visual yang saya
@@ -215,19 +217,24 @@
 
       <section id="creation" class="section">
         <div class="container">
+          <p class="eyebrow">03 / CREATION</p>
           <h2 class="section-title">Creation</h2>
           <p class="section-subtitle">
-            Beberapa hasil karya dan proyek pilihan yang pernah saya kerjakan.
+            Beberapa proyek website pilihan yang pernah saya bangun.
           </p>
+
+          <div class="creation-group-header">
+            <h3 class="creation-group-title">Website</h3>
+            <span class="creation-count">05 / KARYA </span>
+          </div>
 
           <div class="creation-grid">
             <article class="card">
-              <img src="img/quote-filsuf.png" alt="Karya 1" />
-              <img src="img/keranjang-sepatu.png" alt="Karya 2">
-              <h3>Website</h3>
-              <p>
-                Membangun struktur halaman profil responsif dari nol menggunakan
-                HTML5 semantik dan CSS murni tanpa framework.
+              <div class="card-media">
+                <img src="img/quote-filsuf.png" alt="Tampilan Website Kumpulan kutipan Filsuf">
+              </div>
+              
+            
               </p>
             </article>
 

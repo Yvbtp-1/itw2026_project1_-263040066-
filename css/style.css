@@ -447,6 +447,7 @@ nav a span {
   .about-points {
     grid-template-columns: 1fr;
   }
+  
 }
 
 /* 10. Creation Section & Kartu Karya */
@@ -567,6 +568,7 @@ nav a span {
 
 @media (max-width: 600px) {
   .theme-control {
+    order: 1;
   margin-left: auto;
   margin-right: 16px;
 }
@@ -576,6 +578,7 @@ nav a span {
 }
 
 .menu-toggle{
+  order: 2;
   display: flex;
   justify-content: center;
   align-items: center;
