@@ -569,6 +569,17 @@ nav a span {
   outline-offset: 4px;
 }
 
+.card-link-disabled {
+  color: var(--text-muted);
+  cursor: default;
+  text-decoration: none;
+}
+
+.card-link-disabled:hover {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
 /* 11. Contact Section & Formulir */
 .section-subtitle a {
   color: var(--primary);
