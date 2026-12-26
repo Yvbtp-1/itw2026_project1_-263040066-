@@ -377,13 +377,30 @@ nav a span {
 
 @keyframes orbit-spin-1 {
   from {
-    transform: rotateX(68deg) rotateY(-18deg) rotateZ(0); 
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(0deg);
   }
-to {
-  transform: rotateX('angle') rotateY('angle') rotateZ('angle');
-}
+  to {
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(360deg);
+  }
 }
 
+@keyframes orbit-spin-2 {
+  from {
+    transform: rotateX(64deg) rotateY(-38deg) rotateZ(360deg);
+  }
+  to {
+    transform: rotateX(64deg) rotateY(-38deg) rotateZ(0deg);
+  }
+}
+
+@keyframes orbit-spin-3 {
+  from {
+    transform: rotateX(75deg) rotateY(55deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(75deg) rotateY(55deg) rotateZ(360deg);
+  }
+}
 
 .eyebrow {
   font-family: var(--mono-font);
@@ -546,19 +563,7 @@ to {
     grid-template-columns: 1fr;
     gap: 32px;
   }
-.hero-grid {
- grid-template-columns: 1fr;
-  gap: 40px;
-}
 
-.orbit-scene {
-  width: 240px;
-  height: 240px;
-}
- 
-.card:hover {
-  transform: translateY(-4px);
-}
   .about-frame {
     min-height: 240px;
   }
@@ -615,6 +620,9 @@ to {
   transition: transform 0.2s;
 }
 
+.card:hover {
+  transform: translateY(-4px);
+}
 
 
 /* Kotak gambar (rasio seragam, fokus dari bagian atas screenshot web) */
@@ -919,6 +927,11 @@ to {
 
   .card {
     flex-basis: 100%;
+  }
+
+  .orbit-scene {
+    width: 200px;
+    height: 200px;
   }
 }
 
