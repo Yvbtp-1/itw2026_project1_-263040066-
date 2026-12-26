@@ -32,7 +32,7 @@
           <input class="sr-only" type="radio" name="theme" id="theme-system" checked>
           <label for="theme-system" title="Ikuti tema perangkat">
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="4" witdh="18" height="13" rx="2"/>
+              <rect x="3" y="4" width="18" height="13" rx="2"/>
               <path d="M8 21h8m-4-4v4"/>
             </svg>
             <span class="sr-only">Sistem</span>
@@ -60,9 +60,10 @@
 
     <main>
       <section id="hero" class="hero">
-        <div class="container">
-          <p class="hero-greeting">
-            Halo Perkenalkan, Saya Fairuz Maulana Rizky
+        <div class="container hero-grid">
+          <div class="hero-content">
+          <p class="eyebrow hero-greeting">
+            Halo Perkenalkan, &mdash; Saya Fairuz Maulana Rizky
           </p>
           <h1>Dari Ide Jadi <span class="accent-text">Karya.</span></h1>
           <p class="hero-desc">
@@ -75,7 +76,23 @@
             <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
           </div>
         </div>
-      </section>
+    
+    
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit-scene">
+          <div class="orbit-core">FMR</div>
+          <div class="orbit-ring ring-1">
+            <span class="orbit-dot"></span>
+          </div>
+          <div class="orbit-ring ring-2">
+            <span class="orbit-dot"></span>
+          </div>
+          <div class="orbit-ring ring-3"></div>
+        </div>
+      </div>
+    </div>
+    </section>
 
       <section id="about" class="section">
         <div class="container">
@@ -290,7 +307,7 @@
                   class="card-link"
                   target="_blank"
                   aria-label="Kunjungi website profil hindia"
-                  >Kunjungi Website,<span aria-hidden="true">&rarr;</span>
+                  >Kunjungi Website<span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
             </article>
@@ -313,17 +330,16 @@
                   href="https://yvbtp-1.github.io/tenz-valorant-streamer/"
                   class="card-link"
                   target="_blank"
-                  rel="noopener noreferrer"
                   aria-label="Kunjungi website profil streamer"
-                  >Kunjungi Webbsite<span aria-hidden="true">&rarr;</span>
+                  >Kunjungi Website<span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
             </article>
 
             <article class="card">
               <div class="card-media">
-                <img src="assets/ongoing.svg" alt="Placeholder proyek ongoing">
-              </div>
+                <img src="img/ongoing.svg" alt="Placeholder proyek ongoing">
+              </div>  
               <div class="card-body">
                 <h4>Project Ongoing</h4>
                 <p>Proyek portofolio baru sedang dalam proses pengembangan.</p>
